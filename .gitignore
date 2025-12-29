@@ -1,0 +1,23 @@
+# System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Large Data & Archives
+*.zip
+*.tar.gz
+*.rar
+archive/
+chromedriver
+
+# Latex
+*.aux
+*.log
+*.out
