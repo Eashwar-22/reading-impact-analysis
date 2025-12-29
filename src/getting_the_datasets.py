@@ -70,7 +70,7 @@ authors = []
 # iterating over each file and picking the top 20 most rated books of every year
 # note : each file consists around 100k books
 for b in list_of_books:
-    df = pd.read_csv(f'archive/{b}')
+    df = pd.read_csv(f'../data/archive/{b}')
     df = df[(df.Language.isin(['eng','en-US','en-GB']))]      
     df['Name_'] = df['Name'].apply(lambda x: re.sub(r'\W+', ' ',x))
     df['Authors_'] = df['Authors'].apply(lambda x: re.sub(r'\W+', ' ',x))
@@ -128,14 +128,14 @@ for index, row in data.iterrows():
 
     
 # save book dataset
-data.to_csv("book_data_1.csv")
+data.to_csv("../data/book_data_1.csv")
 
 
 '''
 Source 2
 '''
 
-best_sellers = pd.read_excel("best_sellers_book_list.xlsx") # list of best sellig books taken from wikipedia
+best_sellers = pd.read_excel("../data/best_sellers_book_list.xlsx") # list of best sellig books taken from wikipedia
 best_sellers = best_sellers[['title','author','year']].copy()
 best_sellers['author'] = best_sellers['author'].apply(lambda x: remove_sq_brackets(x))
 best_sellers['book author'] = best_sellers['title']+" "+best_sellers['author']
@@ -204,7 +204,7 @@ for b,a in zip(best_sellers['book author'],best_sellers['title']):
 driver.quit()
 
 # save book dataset
-data.to_csv("book_data_2.csv")
+data.to_csv("../data/book_data_2.csv")
 
 
 

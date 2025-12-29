@@ -10,14 +10,11 @@ __pycache__/
 # Jupyter Notebooks
 .ipynb_checkpoints/
 
-# Large Data & Archives
-*.zip
-*.tar.gz
-*.rar
-archive/
-chromedriver
+# Data (Ignore all contents but keep directory)
+data/*
+!data/.gitkeep
 
-# Latex
-*.aux
-*.log
-*.out
+# Output (Optional: Ignore generated plots if desired, currently keeping)
+# output/*
+# !output/.gitkeep
+*.pdf
